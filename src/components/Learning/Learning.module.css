@@ -1,0 +1,97 @@
+.section {
+  padding-block: var(--section-padding);
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: var(--text-headline-lg);
+  font-weight: 600;
+  color: var(--color-primary);
+  padding-bottom: var(--stack-sm);
+  margin-bottom: 3rem;
+  border-bottom: 1px solid var(--color-border-soft);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.card {
+  padding: 2rem;
+  background: var(--color-surface-container-high);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius);
+  transition: border-color var(--border-transition);
+}
+
+.card:hover {
+  border-color: var(--color-accent-hover);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.badge {
+  font-size: var(--text-label);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-tertiary);
+  border: 1px solid var(--color-tertiary);
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius);
+}
+
+.icon {
+  font-size: 1.25rem;
+  color: var(--color-primary);
+  transition: color var(--transition);
+}
+
+.card:hover .icon {
+  color: var(--color-accent-hover);
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-headline-md);
+  font-weight: 600;
+  color: var(--color-on-surface);
+  margin-bottom: 0.5rem;
+}
+
+.cardDesc {
+  color: var(--color-on-surface-variant);
+  margin-bottom: 1.5rem;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0;
+  background: none;
+  border: none;
+  font-family: var(--font-body);
+  font-size: var(--text-label);
+  font-weight: 500;
+  color: var(--color-primary);
+  cursor: pointer;
+  transition: color var(--transition);
+}
+
+.card:hover .cta {
+  color: var(--color-accent-hover);
+}

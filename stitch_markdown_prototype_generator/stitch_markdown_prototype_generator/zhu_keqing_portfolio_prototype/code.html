@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Zhu Keqing - AIPM Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#121414",
+                        "tertiary-container": "#b5ab83",
+                        "surface-bright": "#37393a",
+                        "secondary": "#fab4b8",
+                        "on-tertiary-fixed": "#211b02",
+                        "inverse-surface": "#e2e2e2",
+                        "primary": "#ffb2ba",
+                        "surface-container-high": "#282a2b",
+                        "surface-dim": "#121414",
+                        "on-surface": "#e2e2e2",
+                        "tertiary": "#d1c79d",
+                        "on-primary-container": "#ffe3e5",
+                        "on-primary": "#67001f",
+                        "border-soft": "#E88E8C",
+                        "primary-fixed-dim": "#ffb2ba",
+                        "tertiary-fixed": "#eee3b7",
+                        "on-secondary-container": "#e7a3a7",
+                        "on-tertiary-container": "#463f20",
+                        "surface": "#121414",
+                        "primary-fixed": "#ffd9dc",
+                        "tertiary-fixed-dim": "#d1c79d",
+                        "primary-container": "#b73e54",
+                        "secondary-fixed": "#ffdadb",
+                        "outline-variant": "#574143",
+                        "on-primary-fixed": "#400010",
+                        "outline": "#a58a8c",
+                        "on-secondary": "#4f2227",
+                        "surface-container-highest": "#333535",
+                        "surface-container-lowest": "#0c0f0f",
+                        "on-tertiary": "#373012",
+                        "surface-container-low": "#1a1c1c",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#4e4727",
+                        "on-secondary-fixed-variant": "#6a383c",
+                        "on-surface-variant": "#debfc1",
+                        "error": "#ffb4ab",
+                        "inverse-primary": "#a9334a",
+                        "secondary-container": "#6a383c",
+                        "surface-variant": "#333535",
+                        "surface-container": "#1e2020",
+                        "error-container": "#93000a",
+                        "secondary-fixed-dim": "#fab4b8",
+                        "on-primary-fixed-variant": "#881a34",
+                        "inverse-on-surface": "#2f3131",
+                        "surface-tint": "#ffb2ba",
+                        "accent-hover": "#F99AAC",
+                        "on-background": "#e2e2e2",
+                        "on-secondary-fixed": "#350e13",
+                        "on-error": "#690005"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "margin-mobile": "20px",
+                        "stack-lg": "32px",
+                        "gutter": "24px",
+                        "section-padding-desktop": "120px",
+                        "stack-sm": "8px",
+                        "stack-md": "16px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["DM Sans"],
+                        "display-hero-mobile": ["Playfair Display"],
+                        "body-lg": ["DM Sans"],
+                        "display-hero": ["Playfair Display"],
+                        "body-md": ["DM Sans"],
+                        "label-caps": ["DM Sans"],
+                        "headline-sm": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", { "lineHeight": "100%", "fontWeight": "500" }],
+                        "display-hero-mobile": ["64px", { "lineHeight": "110%", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "160%", "fontWeight": "400" }],
+                        "display-hero": ["120px", { "lineHeight": "110%", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "160%", "fontWeight": "400" }],
+                        "label-caps": ["14px", { "lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "headline-sm": ["24px", { "lineHeight": "140%", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "120%", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "130%", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .rose-particle-bg {
+            background-color: #B73E54;
+            background-image: radial-gradient(circle at 20% 30%, rgba(255,255,255,0.05) 0%, transparent 10%),
+                              radial-gradient(circle at 80% 70%, rgba(255,255,255,0.05) 0%, transparent 15%),
+                              radial-gradient(circle at 50% 50%, rgba(255,255,255,0.03) 0%, transparent 20%);
+        }
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-accent-hover selection:text-on-primary">
+<!-- TopNavBar Component -->
+<nav class="bg-secondary-container dark:bg-secondary-container fixed top-0 w-full z-50 border-b border-soft flat no shadows">
+<div class="flex justify-between items-center px-margin-mobile md:px-gutter py-4 max-w-container-max mx-auto">
+<div class="font-headline-sm text-headline-sm text-primary">ZK</div>
+<!-- Desktop Nav -->
+<ul class="hidden md:flex gap-8 items-center">
+<li class="cursor-pointer active:opacity-80">
+<a class="font-label-caps text-label-caps text-accent-hover border-b-2 border-accent-hover pb-1 hover:text-accent-hover transition-colors duration-300" href="#about">About</a>
+</li>
+<li class="cursor-pointer active:opacity-80">
+<a class="font-label-caps text-label-caps text-on-secondary-container hover:text-accent-hover transition-colors duration-300" href="#experience">Experience</a>
+</li>
+<li class="cursor-pointer active:opacity-80">
+<a class="font-label-caps text-label-caps text-on-secondary-container hover:text-accent-hover transition-colors duration-300" href="#skills">Skills</a>
+</li>
+<li class="cursor-pointer active:opacity-80">
+<a class="font-label-caps text-label-caps text-on-secondary-container hover:text-accent-hover transition-colors duration-300" href="#learning">Learning</a>
+</li>
+</ul>
+<!-- Mobile Nav Toggle (Visual Only) -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main>
+<!-- 1. About Me (Hero) -->
+<section class="min-h-screen flex items-center rose-particle-bg pt-24 px-margin-mobile md:px-gutter relative overflow-hidden" id="about">
+<div class="max-w-container-max mx-auto w-full z-10 relative">
+<h1 class="font-display-hero-mobile text-display-hero-mobile md:font-display-hero md:text-display-hero text-tertiary mb-stack-md">
+                    Hi, I am<br/>
+                    Zhu Keqing<br/>
+<span class="text-on-primary-container opacity-80">我是祝可晴</span>
+</h1>
+<p class="font-headline-md text-headline-md text-on-primary-container mb-stack-lg max-w-2xl">
+                    AIPM · AI Product Manager
+                </p>
+<a class="inline-flex items-center gap-2 bg-background text-tertiary px-8 py-4 rounded hover:bg-secondary-container hover:text-accent-hover transition-colors border border-soft" href="#experience">
+<span class="font-label-caps text-label-caps">View my work</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_downward">arrow_downward</span>
+</a>
+</div>
+<!-- Decorative structural lines -->
+<div class="absolute inset-0 border-l border-r border-soft/20 max-w-container-max mx-auto pointer-events-none"></div>
+</section>
+<!-- 2. Work Experience -->
+<section class="py-section-padding-desktop px-margin-mobile md:px-gutter max-w-container-max mx-auto" id="experience">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-stack-lg border-b border-soft pb-stack-sm inline-block">Work Experience</h2>
+<div class="relative mt-stack-lg">
+<!-- Timeline Line -->
+<div class="absolute left-0 md:left-1/4 top-0 bottom-0 w-px bg-border-soft ml-4 md:ml-0"></div>
+<!-- Timeline Node 1 -->
+<div class="relative flex flex-col md:flex-row mb-section-padding-desktop">
+<div class="md:w-1/4 pl-12 md:pl-0 md:pr-8 pt-2 text-primary font-headline-sm text-headline-sm md:text-right">
+                        2022 — Present
+                    </div>
+<div class="absolute left-4 md:left-1/4 w-2 h-2 bg-background border-2 border-border-soft rounded-full transform -translate-x-1/2 mt-4 md:mt-3"></div>
+<div class="md:w-3/4 pl-12 md:pl-8 mt-4 md:mt-0">
+<div class="bg-secondary-container/50 p-8 border border-soft rounded">
+<h3 class="font-headline-md text-headline-md text-on-primary-container mb-2">Senior AI Product Manager</h3>
+<h4 class="font-body-lg text-body-lg text-tertiary mb-stack-md">Tech Innovations Inc.</h4>
+<ul class="list-disc pl-5 space-y-2 font-body-md text-body-md text-on-surface-variant">
+<li>Led cross-functional teams to develop and launch 3 major LLM-powered enterprise features, increasing user retention by 25%.</li>
+<li>Defined product roadmap and strategy for the core AI orchestration platform.</li>
+<li>Established evaluation metrics for model performance and user satisfaction, bridging the gap between engineering and user needs.</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Timeline Node 2 -->
+<div class="relative flex flex-col md:flex-row">
+<div class="md:w-1/4 pl-12 md:pl-0 md:pr-8 pt-2 text-primary font-headline-sm text-headline-sm md:text-right">
+                        2019 — 2022
+                    </div>
+<div class="absolute left-4 md:left-1/4 w-2 h-2 bg-background border-2 border-border-soft rounded-full transform -translate-x-1/2 mt-4 md:mt-3"></div>
+<div class="md:w-3/4 pl-12 md:pl-8 mt-4 md:mt-0">
+<div class="bg-secondary-container/50 p-8 border border-soft rounded">
+<h3 class="font-headline-md text-headline-md text-on-primary-container mb-2">Product Manager</h3>
+<h4 class="font-body-lg text-body-lg text-tertiary mb-stack-md">Data Dynamics Solutions</h4>
+<ul class="list-disc pl-5 space-y-2 font-body-md text-body-md text-on-surface-variant">
+<li>Managed the lifecycle of predictive analytics tools for financial sector clients.</li>
+<li>Conducted extensive user research to refine the onboarding experience, reducing time-to-value by 40%.</li>
+<li>Collaborated closely with data scientists to translate complex models into intuitive UI elements.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Skills & Strengths -->
+<section class="py-section-padding-desktop px-margin-mobile md:px-gutter bg-surface-container-low border-y border-soft/30" id="skills">
+<div class="max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-12 border-b border-soft pb-stack-sm inline-block">Skills &amp; Strengths</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Category 1 -->
+<div>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-stack-md">Product Strategy</h3>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 border border-soft rounded font-label-md text-label-md text-on-surface hover:text-accent-hover hover:border-accent-hover transition-colors">Roadmapping</span>
+<span class="px-4 py-2 border border-soft rounded font-label-md text-label-md text-on-surface hover:text-accent-hover hover:border-accent-hover transition-colors">GTM Strategy</span>
+<span class="px-4 py-2 border border-soft rounded font-label-md text-label-md text-on-surface hover:text-accent-hover hover:border-accent-hover transition-colors">User Research</span>
+<span class="px-4 py-2 border border-soft rounded font-label-md text-label-md text-on-surface hover:text-accent-hover hover:border-accent-hover transition-colors">Metrics Definition</span>
+</div>
+</div>
+<!-- Category 2 -->
+<div>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-stack-md">AI &amp; ML</h3>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 border border-soft rounded font-label-md text-label-md text-on-surface hover:text-accent-hover hover:border-accent-hover transition-colors">LLM Integration</span>
+<span class="px-4 py-2 border border-soft rounded font-label-md text-label-md text-on-surface hover:text-accent-hover hover:border-accent-hover transition-colors">Prompt Engineering</span>
+<span class="px-4 py-2 border border-soft rounded font-label-md text-label-md text-on-surface hover:text-accent-hover hover:border-accent-hover transition-colors">Model Evaluation</span>
+<span class="px-4 py-2 border border-soft rounded font-label-md text-label-md text-on-surface hover:text-accent-hover hover:border-accent-hover transition-colors">Data Pipeline Concepts</span>
+</div>
+</div>
+<!-- Category 3 -->
+<div>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-stack-md">Technical</h3>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 border border-soft rounded font-label-md text-label-md text-on-surface hover:text-accent-hover hover:border-accent-hover transition-colors">Python (Basic)</span>
+<span class="px-4 py-2 border border-soft rounded font-label-md text-label-md text-on-surface hover:text-accent-hover hover:border-accent-hover transition-colors">SQL</span>
+<span class="px-4 py-2 border border-soft rounded font-label-md text-label-md text-on-surface hover:text-accent-hover hover:border-accent-hover transition-colors">API Design</span>
+<span class="px-4 py-2 border border-soft rounded font-label-md text-label-md text-on-surface hover:text-accent-hover hover:border-accent-hover transition-colors">Figma</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Learning & Exploration -->
+<section class="py-section-padding-desktop px-margin-mobile md:px-gutter max-w-container-max mx-auto" id="learning">
+<div class="flex justify-between items-end mb-12 border-b border-soft pb-stack-sm">
+<h2 class="font-headline-lg text-headline-lg text-primary inline-block m-0">Learning &amp; Exploration</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Card 1 -->
+<div class="bg-surface-container-high border border-soft p-8 rounded group hover:border-accent-hover transition-colors">
+<div class="flex justify-between items-start mb-4">
+<span class="font-label-caps text-label-caps text-tertiary border border-tertiary px-2 py-1 rounded text-xs">Course</span>
+<span class="material-symbols-outlined text-primary group-hover:text-accent-hover" data-icon="school">school</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Deep Learning Specialization</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">DeepLearning.AI via Coursera. Comprehensive foundational understanding of neural networks, structuring ML projects, and sequence models.</p>
+<div class="font-label-md text-label-md text-primary group-hover:text-accent-hover flex items-center gap-1 cursor-pointer">
+                        View Certificate <span class="material-symbols-outlined text-[16px]" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-high border border-soft p-8 rounded group hover:border-accent-hover transition-colors">
+<div class="flex justify-between items-start mb-4">
+<span class="font-label-caps text-label-caps text-tertiary border border-tertiary px-2 py-1 rounded text-xs">Side Project</span>
+<span class="material-symbols-outlined text-primary group-hover:text-accent-hover" data-icon="code">code</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">AI-Powered Journal</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">A personal web app exploring the OpenAI API to analyze daily journal entries and generate weekly mood and theme summaries.</p>
+<div class="font-label-md text-label-md text-primary group-hover:text-accent-hover flex items-center gap-1 cursor-pointer">
+                        Read Case Study <span class="material-symbols-outlined text-[16px]" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-background dark:bg-background w-full py-stack-lg border-t border-soft flat no shadows">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="font-headline-sm text-headline-sm text-primary mb-4 md:mb-0">ZK</div>
+<div class="font-body-md text-body-md text-on-surface-variant text-center md:text-left mb-4 md:mb-0">
+                © 2024 Zhu Keqing. Built with professional authority.
+            </div>
+<ul class="flex gap-6">
+<li>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-accent-hover transition-colors" href="#">Privacy</a>
+</li>
+<li>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-accent-hover transition-colors" href="#">Contact</a>
+</li>
+<li>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-accent-hover transition-colors" href="#">LinkedIn</a>
+</li>
+</ul>
+</div>
+</footer>
+</body></html>

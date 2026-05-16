@@ -1,0 +1,7 @@
+export { default as Navbar } from './Navbar/Navbar'
+export { default as Hero } from './Hero/Hero'
+export { default as WorkExperience } from './WorkExperience/WorkExperience'
+export { default as Skills } from './Skills/Skills'
+export { default as Learning } from './Learning/Learning'
+export { default as Footer } from './Footer/Footer'
+export { default as BounceCards } from './BounceCards'

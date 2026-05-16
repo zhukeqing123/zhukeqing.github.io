@@ -1,0 +1,43 @@
+:root {
+  /* Crimson Editorial — from Stitch DESIGN.md */
+  --color-background: #121414;
+  --color-on-background: #e2e2e2;
+  --color-surface: #121414;
+  --color-on-surface: #e2e2e2;
+  --color-on-surface-variant: #debfc1;
+  --color-surface-container-low: #1a1c1c;
+  --color-surface-container-high: #282a2b;
+  --color-primary: #ffb2ba;
+  --color-on-primary: #67001f;
+  --color-primary-container: #b73e54;
+  --color-on-primary-container: #ffe3e5;
+  --color-secondary-container: #6a383c;
+  --color-on-secondary-container: #e7a3a7;
+  --color-tertiary: #d1c79d;
+  --color-on-tertiary: #373012;
+  --color-border-soft: #e88e8c;
+  --color-accent-hover: #f99aac;
+  --color-nav-dark: #381015;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+
+  --text-display-hero: clamp(3.5rem, 8vw, 7.5rem);
+  --text-headline-lg: 3rem;
+  --text-headline-md: 2rem;
+  --text-headline-sm: 1.5rem;
+  --text-body-lg: 1.125rem;
+  --text-body-md: 1rem;
+  --text-label: 0.875rem;
+
+  --container-max: 1200px;
+  --gutter: 24px;
+  --margin-mobile: 20px;
+  --section-padding: clamp(4rem, 10vw, 7.5rem);
+  --stack-sm: 8px;
+  --stack-md: 16px;
+  --stack-lg: 32px;
+  --radius: 0.5rem;
+  --transition: 300ms ease;
+  --border-transition: 400ms ease;
+}
