@@ -1,5 +1,5 @@
 export const navLinks = [
-  { id: 'about', label: 'About' },
+  { id: 'about', label: '关于我' },
   { id: 'experience', label: 'Experience' },
   { id: 'skills', label: 'Skills' },
   { id: 'learning', label: 'Learning' },
